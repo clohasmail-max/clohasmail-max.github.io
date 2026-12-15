@@ -30459,8 +30459,9 @@ date,region,district,candidate,party,voteshare,candidatevotes,totalvotes
 11/5/2024,RI,2,Democratic,DEM,15,null,FALSE
 11/5/2024,SC,1,Democratic,DEM,1,null,TRUE
 11/5/2024,SC,2,Republican,REP,1,null,FALSE
-11/5/2024,SC,6,Republican,REP,15,null,FALSE
-11/5/2024,SC,4,Democratic,DEM,15,null,FALSE
+11/5/2024,SC,4,Republican,REP,5,null,FALSE
+11/5/2024,SC,3,Republican,REP,15,null,FALSE
+11/5/2024,SC,6,Democratic,DEM,15,null,FALSE
 11/5/2024,SC,5,Republican,REP,5,null,FALSE
 11/5/2024,SC,4,Republican,REP,5,null,FALSE
 11/5/2024,SC,7,Republican,REP,15,null,FALSE
