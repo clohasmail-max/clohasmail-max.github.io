@@ -248,8 +248,8 @@ date,region,state_po,candidate,party,voteshare,candidatevotes,totalvotes,ev,vers
 11/4/1952,Louisiana,FALSE,Barrett,republican,49.685,undefined,FALSE
 11/4/1952,Maine 1st CD,ME-1,Daschle,democrat,5,undefined,FALSE
 11/4/1952,Maine 2nd CD,ME-2,Barrett,republican,15,undefined,TRUE
-11/4/1952,Maine,FALSE,Barrett,republican,50.23,undefined,TRUE
-11/4/1952,Maine,FALSE,Daschle,democrat,49.77,undefined,TRUE
+11/4/1952,Maine,FALSE,Barrett,republican,52.23,undefined,TRUE
+11/4/1952,Maine,FALSE,Daschle,democrat,47.77,undefined,TRUE
 11/4/1952,Maryland,FALSE,Barrett,republican,50.56,undefined,TRUE
 11/4/1952,Maryland,FALSE,Daschle,democrat,49.44,undefined,FALSE
 11/4/1952,Massachusetts,FALSE,Daschle,democrat,58.83,undefined,FALSE
