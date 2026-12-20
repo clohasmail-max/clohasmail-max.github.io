@@ -322,9 +322,11 @@ date,region,state_po,candidate,party,voteshare,candidatevotes,totalvotes,ev,vers
 11/06/1956,Alaska,FALSE,Independent,INDGEN,0,null,FALSE
 11/06/1956,Alaska,FALSE,MacDonald Jr.,democrat,0,null,FALSE
 11/06/1956,Arizona,FALSE,Barrett,republican,15,null,FALSE
-11/06/1956,Arkansas,FALSE,MacDonald Jr.,democrat,15,null,FALSE
+11/06/1956,Arkansas,FALSE,MacDonald Jr.,democrat,65.12,null,FALSE
+11/06/1956,Arkansas,FALSE,Barrett,republican,34.88,null,FALSE
 11/06/1956,California,FALSE,MacDonald Jr.,democrat,15,null,FALSE
-11/06/1956,Colorado,FALSE,Barrett,republican,1,null,FALSE
+11/06/1956,Colorado,FALSE,Barrett,republican,50.56,null,FALSE
+11/06/1956,Colorado,FALSE,MacDonald Jr.,democrat,40.44,null,FALSE
 11/06/1956,Connecticut,FALSE,MacDonald Jr.,democrat,15,null,FALSE
 11/06/1956,Delaware,FALSE,MacDonald Jr.,democrat,15,null,FALSE
 11/06/1956,District of Columbia,FALSE,MacDonald Jr.,democrat,15,null,FALSE
@@ -334,9 +336,10 @@ date,region,state_po,candidate,party,voteshare,candidatevotes,totalvotes,ev,vers
 11/06/1956,Hawaii,FALSE,MacDonald Jr.,democrat,5,null,FALSE
 11/06/1956,Idaho,FALSE,Barrett,republican,15,null,FALSE
 11/06/1956,Illinois,FALSE,MacDonald Jr.,democrat,15,null,FALSE
-11/06/1956,Indiana,FALSE,MacDonald Jr.,democrat,5,null,TRUE
-11/06/1956,Indiana,FALSE,Barrett,republican,0,null,TRUE
-11/06/1956,Iowa,FALSE,MacDonald Jr.,democrat,5,null,FALSE
+11/06/1956,Indiana,FALSE,MacDonald Jr.,democrat,53.40,null,TRUE
+11/06/1956,Indiana,FALSE,Barrett,republican,46.60,null,TRUE
+11/06/1956,Iowa,FALSE,MacDonald Jr.,democrat,57.46,null,FALSE
+11/06/1956,Iowa,FALSE,Barrett,republican,42.54,null,FALSE
 11/06/1956,Kansas,FALSE,Barrett,republican,15,null,FALSE
 11/06/1956,Kentucky,FALSE,Barrett,republican,15,null,FALSE
 11/06/1956,Louisiana,FALSE,MacDonald Jr.,democrat,5,null,FALSE
@@ -346,13 +349,16 @@ date,region,state_po,candidate,party,voteshare,candidatevotes,totalvotes,ev,vers
 11/06/1956,Maine,FALSE,Barrett,republican,0,null,TRUE
 11/06/1956,Maryland,FALSE,MacDonald Jr.,democrat,5,null,TRUE
 11/06/1956,Maryland,FALSE,Barrett,republican,0,null,TRUE
-11/06/1956,Massachusetts,FALSE,MacDonald Jr.,democrat,15,null,FALSE
-11/06/1956,Michigan,FALSE,MacDonald Jr.,democrat,15,null,TRUE
-11/06/1956,Michigan,FALSE,Barrett,republican,0,null,TRUE
+11/06/1956,Massachusetts,FALSE,MacDonald Jr.,democrat,64.42,null,FALSE
+11/06/1956,Massachusetts,FALSE,Barrett,republican,35.58,null,TRUE
+11/06/1956,Michigan,FALSE,MacDonald Jr.,democrat,59.24,null,TRUE
+11/06/1956,Michigan,FALSE,Barrett,republican,40.76,null,TRUE
 11/06/1956,Minnesota,FALSE,MacDonald Jr.,democrat,15,null,FALSE
 11/06/1956,Mississippi,FALSE,Barrett,republican,15,null,FALSE
-11/06/1956,Missouri,FALSE,MacDonald Jr.,democrat,5,null,FALSE
-11/06/1956,Montana,FALSE,Barrett,republican,1,null,FALSE
+11/06/1956,Missouri,FALSE,MacDonald Jr.,democrat,56.96,null,FALSE
+11/06/1956,Missouri,FALSE,Barrett,republican,43.04,null,FALSE
+11/06/1956,Montana,FALSE,Barrett,republican,50.61,null,FALSE
+11/06/1956,Montana,FALSE,MacDonald Jr.,democrat,49.39,null,FALSE
 11/06/1956,NE-1,TRUE,Independent,INDGEN,0,null,FALSE
 11/06/1956,NE-2,TRUE,Independent,INDGEN,0,null,FALSE
 11/06/1956,NE-3,TRUE,Independent,INDGEN,0,null,FALSE
@@ -365,7 +371,6 @@ date,region,state_po,candidate,party,voteshare,candidatevotes,totalvotes,ev,vers
 11/06/1956,New Mexico,FALSE,Barrett,republican,0,null,TRUE
 11/06/1956,New York,FALSE,MacDonald Jr.,democrat,65.06,null,FALSE
 11/06/1956,New York,FALSE,Barrett,republican,34.94,null,TRUE
-
 11/06/1956,North Carolina,FALSE,MacDonald Jr.,democrat,50.17,null,TRUE
 11/06/1956,North Carolina,FALSE,Barrett,republican,49.83,null,TRUE
 11/06/1956,North Carolina,FALSE,Barrett,republican,0,null,TRUE
