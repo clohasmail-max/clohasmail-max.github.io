@@ -201,35 +201,59 @@ date,region,state_po,candidate,party,voteshare,candidatevotes,totalvotes,ev,vers
 11/02/1948,Wyoming,FALSE,Mindy,republican,5,undefined,FALSE
 11/02/1948,National Popular Vote,FALSE,MacDonald Jr.,democrat,64,undefined,FALSE
 11/02/1948,National Popular Vote,FALSE,Mindy,republican,36,undefined,FALSE
-11/4/1952,Alabama,FALSE,Barrett,republican,15,undefined,FALSE
-11/4/1952,Alaska,FALSE,Independent,INDGEN,0,null,FALSE
-11/4/1952,Alaska,FALSE,Daschle,democrat,0,undefined,FALSE
-11/4/1952,Alaska,FALSE,Barrett,republican,15,undefined,FALSE
-11/4/1952,Arizona,FALSE,Barrett,republican,15,undefined,FALSE
-11/4/1952,Arkansas,FALSE,Daschle,democrat,5,undefined,FALSE
-11/4/1952,California,FALSE,Daschle,democrat,5,undefined,FALSE
-11/4/1952,Colorado,FALSE,Barrett,republican,1,undefined,TRUE
-11/4/1952,Connecticut,FALSE,Daschle,democrat,15,undefined,FALSE
-11/4/1952,Delaware,FALSE,Daschle,democrat,15,undefined,FALSE
-11/4/1952,Delaware,FALSE,Barrett,republican,0,undefined,FALSE
-11/4/1952,District of Columbia,FALSE,Daschle,democrat,15,undefined,FALSE
-11/4/1952,Florida,FALSE,Barrett,republican,1,undefined,TRUE
-11/4/1952,Georgia,FALSE,Independent,INDGEN,0,null,TRUE
-11/4/1952,Georgia,FALSE,Barrett,republican,15,undefined,TRUE
-11/4/1952,Hawaii,FALSE,Daschle,democrat,1,undefined,FALSE
-11/4/1952,Idaho,FALSE,Barrett,republican,15,undefined,FALSE
-11/4/1952,Illinois,FALSE,Daschle,democrat,15,undefined,FALSE
-11/4/1952,Indiana,FALSE,Barrett,republican,1,undefined,TRUE
-11/4/1952,Iowa,FALSE,Daschle,democrat,5,undefined,FALSE
-11/4/1952,Kansas,FALSE,Barrett,republican,15,undefined,TRUE
-11/4/1952,Kentucky,FALSE,Barrett,republican,15,undefined,TRUE
+11/4/1952,Alabama,FALSE,Barrett,republican,61.71,undefined,FALSE
+11/4/1952,Alabama,FALSE,Daschle,democrat,38.29,undefined,FALSE
+
+11/4/1952,Alaska,FALSE,Daschle,democrat,34.94,undefined,FALSE
+11/4/1952,Alaska,FALSE,Barrett,republican,65.06,undefined,FALSE
+
+11/4/1952,Arizona,FALSE,Barrett,republican,63.77,undefined,FALSE
+11/4/1952,Arizona,FALSE,Daschle,democrat,36.23,undefined,FALSE
+
+
+11/4/1952,Arkansas,FALSE,Daschle,democrat,53.42,undefined,FALSE
+11/4/1952,Arkansas,FALSE,Barrett,republican,46.58,undefined,TRUE
+
+11/4/1952,California,FALSE,Daschle,democrat,54.31,undefined,FALSE
+11/4/1952,California,FALSE,Barrett,republican,45.69,undefined,TRUE
+
+11/4/1952,Colorado,FALSE,Barrett,republican,52.30,undefined,TRUE
+11/4/1952,Colorado,FALSE,Daschle,democrat,47.70,undefined,TRUE
+
+11/4/1952,Connecticut,FALSE,Daschle,democrat,59.60,undefined,FALSE
+11/4/1952,Connecticut,FALSE,Barrett,republican,40.40,undefined,FALSE
+11/4/1952,Delaware,FALSE,Daschle,democrat,58.08,undefined,FALSE
+11/4/1952,Delaware,FALSE,Barrett,republican,41.92,undefined,FALSE
+11/4/1952,District of Columbia,FALSE,Daschle,democrat,88.38,undefined,FALSE
+11/4/1952,District of Columbia,FALSE,Barrett,republican,11.62,undefined,FALSE
+11/4/1952,Florida,FALSE,Barrett,republican,51.53,undefined,TRUE
+11/4/1952,Florida,FALSE,Daschle,democrat,48.47,undefined,TRUE
+11/4/1952,Georgia,FALSE,Barrett,republican,59.73,undefined,TRUE
+11/4/1952,Georgia,FALSE,Daschle,democrat,40.27,undefined,TRUE
+11/4/1952,Hawaii,FALSE,Daschle,democrat,50.62,undefined,FALSE
+11/4/1952,Hawaii,FALSE,Barrett,republican,49.38,undefined,FALSE
+11/4/1952,Idaho,FALSE,Barrett,republican,69.26,undefined,FALSE
+11/4/1952,Idaho,FALSE,Daschle,democrat,30.74,undefined,FALSE
+11/4/1952,Illinois,FALSE,Daschle,democrat,57.51,undefined,FALSE
+11/4/1952,Illinois,FALSE,Barrett,republican,42.49,undefined,FALSE
+11/4/1952,Indiana,FALSE,Barrett,republican,51.20,undefined,TRUE
+11/4/1952,Indiana,FALSE,Daschle,democrat,48.80,undefined,TRUE
+11/4/1952,Iowa,FALSE,Daschle,democrat,53.97,undefined,FALSE
+11/4/1952,Iowa,FALSE,Barrett,republican,46.03,undefined,FALSE
+11/4/1952,Kansas,FALSE,Barrett,republican,64.45,undefined,TRUE
+11/4/1952,Kansas,FALSE,Daschle,democrat,35.55,undefined,TRUE
+11/4/1952,Kentucky,FALSE,Barrett,republican,60.66,undefined,TRUE
+11/4/1952,Kentucky,FALSE,Daschle,democrat,39.34,undefined,FALSE
 11/4/1952,Louisiana,FALSE,Daschle,democrat,50.315,undefined,FALSE
 11/4/1952,Louisiana,FALSE,Barrett,republican,49.685,undefined,FALSE
 11/4/1952,Maine 1st CD,ME-1,Daschle,democrat,5,undefined,FALSE
 11/4/1952,Maine 2nd CD,ME-2,Barrett,republican,15,undefined,TRUE
-11/4/1952,Maine,FALSE,Barrett,republican,1,undefined,TRUE
-11/4/1952,Maryland,FALSE,Barrett,republican,1,undefined,TRUE
-11/4/1952,Massachusetts,FALSE,Daschle,democrat,15,undefined,FALSE
+11/4/1952,Maine,FALSE,Barrett,republican,50.23,undefined,TRUE
+11/4/1952,Maine,FALSE,Daschle,democrat,49.77,undefined,TRUE
+11/4/1952,Maryland,FALSE,Barrett,republican,50.56,undefined,TRUE
+11/4/1952,Maryland,FALSE,Daschle,democrat,49.44,undefined,FALSE
+11/4/1952,Massachusetts,FALSE,Daschle,democrat,58.83,undefined,FALSE
+11/4/1952,Massachusetts,FALSE,Barrett,republican,41.17,undefined,TRUE
 11/4/1952,Michigan,FALSE,Barrett,republican,50.06,undefined,TRUE
 11/4/1952,Michigan,FALSE,Daschle,democrat,49.94,undefined,TRUE
 11/4/1952,Minnesota,FALSE,Daschle,democrat,15,undefined,FALSE
@@ -253,7 +277,9 @@ date,region,state_po,candidate,party,voteshare,candidatevotes,totalvotes,ev,vers
 11/4/1952,New Mexico,FALSE,Barrett,republican,52.06,undefined,TRUE
 11/4/1952,New York,FALSE,Barrett,republican,40.89,undefined,FALSE
 11/4/1952,New York,FALSE,Daschle,democrat,59.11,undefined,FALSE
-11/4/1952,North Carolina,FALSE,Barrett,republican,5,undefined,TRUE
+11/4/1952,North Carolina,FALSE,Barrett,republican,56.41,undefined,TRUE
+11/4/1952,North Carolina,FALSE,Daschle,democrat,43.59,undefined,TRUE
+
 11/4/1952,North Dakota,FALSE,Barrett,republican,55.41,undefined,TRUE
 11/4/1952,North Dakota,FALSE,Daschle,democrat,44.59,undefined,TRUE
 11/4/1952,Ohio,FALSE,Barrett,republican,52.02,undefined,TRUE
