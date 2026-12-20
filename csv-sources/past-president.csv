@@ -279,7 +279,6 @@ date,region,state_po,candidate,party,voteshare,candidatevotes,totalvotes,ev,vers
 11/4/1952,New York,FALSE,Daschle,democrat,59.11,undefined,FALSE
 11/4/1952,North Carolina,FALSE,Barrett,republican,56.41,undefined,TRUE
 11/4/1952,North Carolina,FALSE,Daschle,democrat,43.59,undefined,TRUE
-
 11/4/1952,North Dakota,FALSE,Barrett,republican,55.41,undefined,TRUE
 11/4/1952,North Dakota,FALSE,Daschle,democrat,44.59,undefined,TRUE
 11/4/1952,Ohio,FALSE,Barrett,republican,52.02,undefined,TRUE
@@ -317,6 +316,7 @@ date,region,state_po,candidate,party,voteshare,candidatevotes,totalvotes,ev,vers
 11/4/1952,National Popular Vote,FALSE,Independent,INDGEN,0,null,TRUE
 11/4/1952,National Popular Vote,FALSE,Barrett,republican,51,undefined,TRUE
 11/4/1952,National Popular Vote,FALSE,Daschle,democrat,49,undefined,TRUE
+
 11/06/1956,Alabama,FALSE,Barrett,republican,15,null,FALSE
 11/06/1956,Alaska,FALSE,Barrett,republican,15,null,FALSE
 11/06/1956,Alaska,FALSE,Independent,INDGEN,0,null,FALSE
@@ -363,7 +363,9 @@ date,region,state_po,candidate,party,voteshare,candidatevotes,totalvotes,ev,vers
 11/06/1956,New Jersey,FALSE,MacDonald Jr.,democrat,15,null,FALSE
 11/06/1956,New Mexico,FALSE,MacDonald Jr.,democrat,5,null,TRUE
 11/06/1956,New Mexico,FALSE,Barrett,republican,0,null,TRUE
-11/06/1956,New York,FALSE,MacDonald Jr.,democrat,15,null,FALSE
+11/06/1956,New York,FALSE,MacDonald Jr.,democrat,65.06,null,FALSE
+11/06/1956,New York,FALSE,Barrett,republican,34.94,null,TRUE
+
 11/06/1956,North Carolina,FALSE,MacDonald Jr.,democrat,50.17,null,TRUE
 11/06/1956,North Carolina,FALSE,Barrett,republican,49.83,null,TRUE
 11/06/1956,North Carolina,FALSE,Barrett,republican,0,null,TRUE
@@ -390,6 +392,7 @@ date,region,state_po,candidate,party,voteshare,candidatevotes,totalvotes,ev,vers
 11/06/1956,National Popular Vote,FALSE,MacDonald Jr.,democrat,55,null,TRUE
 11/06/1956,National Popular Vote,FALSE,Barrett,republican,45,null,TRUE
 11/06/1956,National Popular Vote,FALSE,Independent,INDGEN,0,null,TRUE",
+
 11/08/1960,Alabama,FALSE,Johnson,republican,15,null,FALSE
 11/08/1960,Alaska,FALSE,Johnson,republican,15,null,FALSE
 11/08/1960,Alaska,FALSE,Independent,INDGEN,0,null,FALSE
